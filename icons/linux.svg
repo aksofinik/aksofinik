@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="36" viewBox="0 0 120 36" role="img" aria-label="Linux">
+  <title>Linux</title>
+  <style>
+    .outline{fill:#d7d4e7}.bg{fill:#f7f6fc}.word{fill:#292343}
+    @media (prefers-color-scheme: dark) {
+      .outline{fill:#413a65}.bg{fill:#1e1b36}.word{fill:#f6f1ff}
+    }
+  </style>
+  <path class="outline" d="M4 0H116v2h2v2h2v28h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+  <path class="bg" d="M4 1H116v2h2v2h1v26h-1v2h-2v1H4v-1H3v-2H1V5h2V3h1z"/>
+  <g transform="translate(29 8)" shape-rendering="crispEdges">
+<path fill="#252349" d="M7 1h6v1h-6zM6 2h1v1h-1zm5 0h3v1h-3zM6 3h8v1h-8zM6 4h1v4h-1zM9 4h2v1h-2zm4 0h1v4h-1zM8 5h4v2h-4zM5 8h3v1h-3zm7 0h3v2h-3zM5 9h1v1h-1zM7 9h1v1h-1zM4 10h2v2h-2zm9 0h3v2h-3zM3 12h1v2h-1zm2 0h1v2h-1zm9 0h3v3h-3zM3 14h3v1h-3zm3 1h1v1h-1zm7 0h1v1h-1zM9 17h2v2h-2z"/>
+<path fill="#47446a" d="M7 2h4v1h-4zM6 9h1v3h-1zM4 12h1v2h-1z"/>
+<path fill="#fff4d8" d="M7 4h2v1h-2zm4 0h2v1h-2zM7 5h1v3h-1zm5 0h1v3h-1zM8 9h1v1h-1zm3 0h1v1h-1zM7 10h6v2h-6zM6 12h8v3h-8zm1 3h6v1h-6zm1 1h4v1h-4z"/>
+<path fill="#ffbd4b" d="M8 7h4v2h-4zM3 15h3v1h-3zm11 0h3v1h-3zM2 16h6v1h-6zm10 0h6v1h-6zM2 17h5v2h-5zm11 0h5v2h-5z"/>
+<path fill="#e38339" d="M9 9h2v1h-2z"/>
+<path fill="#f39939" d="M7 17h2v2h-2zm4 0h2v2h-2z"/>
+  </g>
+  <path class="word" d="M56.9 23L63.6 23L63.6 21.4L58.8 21.4L58.8 12.5L56.9 12.5ZM64.8 23L66.6 23L66.6 15.5L64.8 15.5ZM65.7 14.4C66.3 14.4 66.7 14 66.7 13.4C66.7 12.8 66.3 12.4 65.7 12.4C65.1 12.4 64.6 12.8 64.6 13.4C64.6 14 65.1 14.4 65.7 14.4ZM69.9 18.8C69.9 17.5 70.6 16.9 71.6 16.9C72.5 16.9 73.1 17.5 73.1 18.6L73.1 23L74.9 23L74.9 18.3C74.9 16.4 73.8 15.4 72.2 15.4C71.2 15.4 70.4 15.8 69.9 16.7L69.9 15.5L68.1 15.5L68.1 23L69.9 23ZM79.1 23.2C80.1 23.2 80.9 22.7 81.4 21.9L81.4 23L83.2 23L83.2 15.5L81.4 15.5L81.4 19.8C81.4 21 80.7 21.6 79.7 21.6C78.8 21.6 78.2 21 78.2 19.9L78.2 15.5L76.4 15.5L76.4 20.2C76.4 22.1 77.5 23.2 79.1 23.2ZM84.1 23L86.1 23L87 21.7C87.3 21.2 87.5 20.8 87.8 20.4C88 20.8 88.3 21.2 88.6 21.7L89.5 23L91.5 23L88.8 19.2L91.3 15.5L89.4 15.5L88.6 16.7C88.3 17.2 88.1 17.6 87.8 18C87.5 17.6 87.3 17.2 87 16.7L86.2 15.5L84.2 15.5L86.8 19.2ZM91.6 23"/>
+</svg>
